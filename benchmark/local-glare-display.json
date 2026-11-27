@@ -1,0 +1,42 @@
+{
+  "scope": "Synthetic local glare applied to known archive photos; fixed original benchmark and inspection counts; no new field evidence.",
+  "source_summary_sha256": "345005042c81dc27b0aecbcf9f2caf48a50d55251984697d5c5951e4e03b42a2",
+  "lots": {
+    "appliance": {
+      "rows": 2201,
+      "picks": 440,
+      "clean_pct": 16.62203504917107,
+      "baseline_left_g": 13.1073,
+      "conditions": {
+        "glare_small": {
+          "two_miss_left_g": 11.2216,
+          "two_miss_pct": 14.386639506229352,
+          "invalid": 0
+        },
+        "glare_broad": {
+          "two_miss_left_g": 15.8993,
+          "two_miss_pct": -21.301107016700616,
+          "invalid": 0
+        }
+      }
+    },
+    "phone": {
+      "rows": 3101,
+      "picks": 620,
+      "clean_pct": 15.082572736275795,
+      "baseline_left_g": 29.8888,
+      "conditions": {
+        "glare_small": {
+          "two_miss_left_g": 27.2138,
+          "two_miss_pct": 8.949840743020797,
+          "invalid": 0
+        },
+        "glare_broad": {
+          "two_miss_left_g": 37.7228,
+          "two_miss_pct": -26.21048687133642,
+          "invalid": 0
+        }
+      }
+    }
+  }
+}

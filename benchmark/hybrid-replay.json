@@ -1,0 +1,43 @@
+{
+  "method": "hybrid-area fixed challenger; both original lots previously viewed",
+  "results": {
+    "appliance": {
+      "baseline": {
+        "residual_g": 13.1073,
+        "non_target_inspected_g": 37.4547
+      },
+      "hybrid-area": {
+        "residual_g": 10.4425,
+        "non_target_inspected_g": 28.0452
+      },
+      "swap_audit": {
+        "slots_changed": 98,
+        "target_g_gained": 3.6168,
+        "target_g_lost": 0.952,
+        "largest_new_target_id": 1238,
+        "largest_new_target_g": 0.42,
+        "gain_percent_excluding_largest_new_target": 17.693283835016118
+      }
+    },
+    "phone": {
+      "baseline": {
+        "residual_g": 29.8888,
+        "non_target_inspected_g": 65.042
+      },
+      "hybrid-area": {
+        "residual_g": 23.7658,
+        "non_target_inspected_g": 61.915
+      },
+      "swap_audit": {
+        "slots_changed": 82,
+        "target_g_gained": 10.754,
+        "target_g_lost": 4.631,
+        "largest_new_target_id": 256,
+        "largest_new_target_g": 6.702,
+        "gain_percent_excluding_largest_new_target": -2.497110424896927
+      }
+    }
+  },
+  "pooled_reduction_percent": 20.43859791934617,
+  "independent_reducer_verified": true
+}

@@ -1,0 +1,120 @@
+{
+  "kind": "fixed-slot research replay, not a timed operator or plant test",
+  "model": "ExtraTrees: RGB + image-derived geometry",
+  "results": [
+    {
+      "testLot": "appliance",
+      "n": 2201,
+      "auc": 0.863835,
+      "totalTargetGrams": 47.1913,
+      "inspection": {
+        "0.05": {
+          "slots": 110,
+          "residualTargetGrams": {
+            "confidence": 38.3006,
+            "area": 33.0023,
+            "estimatedMass": 34.5483,
+            "probabilityArea": 29.0803,
+            "probabilityEstimatedTargetMass": 28.5133,
+            "expectedTargetMass": 35.6638,
+            "idealKnownTargetMass": 11.0873
+          },
+          "bestStandalone": "area",
+          "bestIncludingOtherMassAware": "probabilityEstimatedTargetMass",
+          "relativeReductionVsStandalone": 0.11884,
+          "relativeReductionIncludingOtherMassAware": -0.019885
+        },
+        "0.1": {
+          "slots": 220,
+          "residualTargetGrams": {
+            "confidence": 34.0511,
+            "area": 29.9243,
+            "estimatedMass": 30.4923,
+            "probabilityArea": 21.6433,
+            "probabilityEstimatedTargetMass": 22.5903,
+            "expectedTargetMass": 24.7345,
+            "idealKnownTargetMass": 2.9663
+          },
+          "bestStandalone": "area",
+          "bestIncludingOtherMassAware": "probabilityEstimatedTargetMass",
+          "relativeReductionVsStandalone": 0.276732,
+          "relativeReductionIncludingOtherMassAware": 0.041921
+        },
+        "0.2": {
+          "slots": 440,
+          "residualTargetGrams": {
+            "confidence": 26.0141,
+            "area": 24.4723,
+            "estimatedMass": 24.3013,
+            "probabilityArea": 13.2496,
+            "probabilityEstimatedTargetMass": 13.1073,
+            "expectedTargetMass": 15.361,
+            "idealKnownTargetMass": 0.0
+          },
+          "bestStandalone": "estimatedMass",
+          "bestIncludingOtherMassAware": "probabilityEstimatedTargetMass",
+          "relativeReductionVsStandalone": 0.454778,
+          "relativeReductionIncludingOtherMassAware": -0.010857
+        }
+      }
+    },
+    {
+      "testLot": "phone",
+      "n": 3101,
+      "auc": 0.845546,
+      "totalTargetGrams": 116.8408,
+      "inspection": {
+        "0.05": {
+          "slots": 155,
+          "residualTargetGrams": {
+            "confidence": 103.6692,
+            "area": 75.9378,
+            "estimatedMass": 72.3258,
+            "probabilityArea": 66.7448,
+            "probabilityEstimatedTargetMass": 76.8908,
+            "expectedTargetMass": 73.6498,
+            "idealKnownTargetMass": 27.7838
+          },
+          "bestStandalone": "estimatedMass",
+          "bestIncludingOtherMassAware": "estimatedMass",
+          "relativeReductionVsStandalone": 0.077165,
+          "relativeReductionIncludingOtherMassAware": 0.077165
+        },
+        "0.1": {
+          "slots": 310,
+          "residualTargetGrams": {
+            "confidence": 83.1785,
+            "area": 61.7538,
+            "estimatedMass": 51.9178,
+            "probabilityArea": 49.3318,
+            "probabilityEstimatedTargetMass": 53.0838,
+            "expectedTargetMass": 59.3498,
+            "idealKnownTargetMass": 7.9898
+          },
+          "bestStandalone": "estimatedMass",
+          "bestIncludingOtherMassAware": "estimatedMass",
+          "relativeReductionVsStandalone": 0.04981,
+          "relativeReductionIncludingOtherMassAware": 0.04981
+        },
+        "0.2": {
+          "slots": 620,
+          "residualTargetGrams": {
+            "confidence": 55.193,
+            "area": 42.0428,
+            "estimatedMass": 38.4938,
+            "probabilityArea": 27.4858,
+            "probabilityEstimatedTargetMass": 29.8888,
+            "expectedTargetMass": 37.0558,
+            "idealKnownTargetMass": 0.0
+          },
+          "bestStandalone": "estimatedMass",
+          "bestIncludingOtherMassAware": "probabilityEstimatedTargetMass",
+          "relativeReductionVsStandalone": 0.285968,
+          "relativeReductionIncludingOtherMassAware": 0.080398
+        }
+      }
+    }
+  ],
+  "source": "https://zenodo.org/records/12759617",
+  "note": "A simulated inspection selects a correct target with perfect review; unpicked visual-class mass is not actual loss or landfill."
+}

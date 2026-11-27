@@ -1,0 +1,59 @@
+[hidden]{display:none!important}
+.workspace-nav,.audit-buttons{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.workspace-nav{padding-top:16px}
+.workspace-nav button,#audit button:not(.primary),.audit-import{border:1px solid var(--edge);border-radius:6px;background:var(--panel);color:var(--ink);padding:8px 12px;min-height:42px;font-size:.88rem}
+.workspace-nav button[aria-pressed=true]{color:var(--lime);border-color:var(--lime)}
+#audit h2{font-size:1.2rem;margin:0 0 14px}
+.audit-how,.audit-controls,.audit-ledger,.audit-result{margin:16px 0;padding:16px;border:1px solid var(--edge);border-radius:10px;background:var(--panel)}
+.audit-how summary{cursor:pointer;font-weight:650}
+.audit-how li{margin:.45em 0;color:var(--muted)}
+.audit-controls>label{max-width:440px;margin-bottom:12px}
+#audit label:not(.audit-import){display:grid;gap:4px;font-size:.85rem;color:var(--muted)}
+#audit input:not([type=file]),#audit select{border:1px solid var(--edge);border-radius:5px;padding:9px 8px;width:100%;min-width:0;background:var(--bg);color:var(--ink);font:inherit}
+#audit input:not([type=file])::placeholder{color:var(--muted2);opacity:1}
+#audit input[aria-invalid=true]{border-color:#ff9e9e}
+.audit-import{position:relative;cursor:pointer;display:inline-flex;align-items:center;overflow:hidden}
+.audit-import input{opacity:0;position:absolute;inset:0;width:100%;cursor:pointer}
+.audit-import:focus-within{outline:2px solid var(--lime);outline-offset:2px}
+.audit-row{border:1px solid var(--edge);margin:0 0 12px;border-radius:6px;padding:10px;min-width:0}
+.audit-row legend{font: .75rem var(--mono);color:var(--muted);padding:0 6px}
+.audit-fields{display:grid;grid-template-columns:1.4fr .65fr 1fr 1fr 1fr auto;align-items:end;gap:8px}
+.audit-help,#audit-status,#audit-message{color:var(--muted);font-size:.88rem}
+/* Keep the initially empty status in the accessibility tree for the first async message. */
+#audit-status:empty{margin:0}
+.audit-duplicate-labels{margin:0;color:#ffcfaa;font-size:.88rem}
+.audit-duplicate-labels:not(:empty){margin:0 0 12px;padding:8px 10px;border-left:3px solid #e1aa85;background:var(--bg)}
+#audit-stats dl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+#audit-stats dl>div{padding:10px;border:1px solid var(--edge);border-radius:6px}
+#audit-stats dt{color:var(--muted);font-size:.8rem}
+#audit-stats dd{margin:4px 0 0;color:var(--lime);font-weight:650}
+@media(max-width:760px){.audit-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){#audit-stats dl{grid-template-columns:1fr}.audit-controls,.audit-ledger,.audit-result{padding:12px}}
+
+.capture-review-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem}
+.capture-review-controls label{display:grid;gap:.35rem;min-width:0}
+.capture-review-controls input{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+
+/* These visible native file buttons must be as easy to tap as the audit controls. */
+.capture-review-controls input[type=file]{min-height:52px;font:inherit;font-size:.85rem}
+.capture-review-controls input[type=file]::-webkit-file-upload-button{
+  min-height:52px;max-width:100%;margin-inline-end:6px;padding-inline:10px;
+  border:1px solid var(--edge);border-radius:5px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer
+}
+.capture-review-controls input[type=file]::file-selector-button{
+  min-height:52px;max-width:100%;margin-inline-end:6px;padding-inline:10px;
+  border:1px solid var(--edge);border-radius:5px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer
+}
+
+/* Keep layout changes within an audit row without deferring off-screen controls. */
+@supports (contain:layout) {
+ .audit-fields{contain:layout}
+}
+
+.audit-support-link{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;color:var(--muted);font-size:.88rem}
+.audit-support-link a{color:var(--ink);text-underline-offset:.18em}
+.audit-support-link a:focus-visible,#audit-supporting-title:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.audit-support{margin:30px 0 16px}
+#audit-supporting-title,#audit-name{scroll-margin-top:16px}
+
+#audit-save-status:empty { margin: 0; }

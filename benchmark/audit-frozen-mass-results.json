@@ -1,0 +1,38 @@
+{
+  "scope": "Independent arithmetic on same replay, not independent evidence",
+  "lots": {
+    "appliance": {
+      "slots": 440,
+      "truth_csv_sha256": "e8e520c6b32ec2b07c3d6dfe20df6db0d0d24807388d20d42841c3938dec3de1",
+      "baseline_pick_id_sha256": "9ae06bbc71086b2a37fd0b2bcf5c8dc379fdcec95d97818049ff842b6e69cf9b",
+      "four_head_pick_id_sha256": "da2859282dc7ab5e5179d69393ffb542f30830b956bc5fe12a8786939e78306e",
+      "metrics": {
+        "baseline_left_g": "13.1073",
+        "four-head_left_g": "10.2286",
+        "one_miss_left_g": "10.5956",
+        "two_miss_left_g": "10.9286",
+        "four-head_non_target_g": "28.2317",
+        "nominal_pct": "21.96257047599429325642962319",
+        "one_miss_pct": "19.16260404507411900238798227",
+        "two_miss_pct": "16.62203504917107260839379582"
+      }
+    },
+    "phone": {
+      "slots": 620,
+      "truth_csv_sha256": "6b49aa4d6e243f11e804e026de72064598d9d1ae2232d49492bb5ffaea6b6267",
+      "baseline_pick_id_sha256": "777979eb6162999795a280dfaa6ef900d08133597ec7b041b7db59c0c1409f7a",
+      "four_head_pick_id_sha256": "6890d5aabdf5653fe0d5fe42dc61b321d8cc8ed966b26ac07ab0fb7a0da524a2",
+      "metrics": {
+        "baseline_left_g": "29.8888",
+        "four-head_left_g": "17.5488",
+        "one_miss_left_g": "24.2228",
+        "two_miss_left_g": "25.3808",
+        "four-head_non_target_g": "56.6940",
+        "nominal_pct": "41.28636813789780787452155992",
+        "one_miss_pct": "18.95693370091806964481678756",
+        "two_miss_pct": "15.08257273627579561574904312"
+      }
+    }
+  },
+  "exact_pooled_left_reduction_pct": "35.39553587418393761294629048"
+}

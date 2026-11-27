@@ -1,0 +1,20 @@
+{
+  "scope": "Hypothetical measurement and label sensitivity on the same known archive; rank and inspection budgets fixed.",
+  "mass_summary_sha256": "c97d8a9fd77e1c305876a996e82121b0d566544f41d6b86abd0c8bc0ce03d10a",
+  "label_summary_sha256": "fbcc20387b0a6977998c944ac3193d092cf6c06e6d531f277b6d0a045402b163",
+  "assumed_error_grams_per_fragment": 0.0005,
+  "lots": {
+    "appliance": {
+      "point_two_miss_pct": 16.622035049171068,
+      "lower_two_miss_pct": 16.313419347979618,
+      "label_scan_rows": 2201,
+      "one_flip_cases_failing_gate": 19
+    },
+    "phone": {
+      "point_two_miss_pct": 15.082572736275779,
+      "lower_two_miss_pct": 14.924776195015287,
+      "label_scan_rows": 3101,
+      "one_flip_cases_failing_gate": 433
+    }
+  }
+}

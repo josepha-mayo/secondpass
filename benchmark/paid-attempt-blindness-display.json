@@ -1,0 +1,63 @@
+{
+  "scope": "Known archived lots, frozen attempted slots, same unidentified fragment IDs, no backfill; not operator data.",
+  "exact_replay_receipt_sha256": "2bd585ec91305d36744b4a5e3d5f634e4cf0cb9cc5425c472bd7b5ee2a0923ee",
+  "lots": {
+    "appliance": {
+      "slots": 440,
+      "baseline": 13.1073,
+      "challenger": 10.2286,
+      "bounds": [
+        [
+          15.6273,
+          12.7486,
+          18.420968433446596,
+          221
+        ],
+        [
+          15.6273,
+          13.1686,
+          15.733364048812016,
+          24311
+        ]
+      ]
+    },
+    "phone": {
+      "slots": 620,
+      "baseline": 29.8888,
+      "challenger": 17.5488,
+      "bounds": [
+        [
+          29.8888,
+          24.2508,
+          18.863253124916355,
+          307
+        ],
+        [
+          29.8888,
+          25.6088,
+          14.319745188833275,
+          46972
+        ]
+      ]
+    },
+    "pooled": {
+      "slots": 1060,
+      "baseline": 42.9961,
+      "challenger": 27.7774,
+      "bounds": [
+        [
+          42.9961,
+          34.4794,
+          19.808075616160536,
+          527
+        ],
+        [
+          51.6961,
+          43.1794,
+          16.474550304568428,
+          138602
+        ]
+      ]
+    }
+  }
+}

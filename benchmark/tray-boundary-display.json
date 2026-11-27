@@ -1,0 +1,459 @@
+{
+  "scope": "Synthetic sub-tray partition of known archives, same total picks; no physically independent trays or measured sorting trial.",
+  "lots": {
+    "appliance": {
+      "source_summary_sha256": "9349d516e64d3b748e10fbd02c98325bdbb3f6290720cd06cef9a1758c89887d",
+      "whole_lot_two_miss_pct": 16.622035049171092,
+      "trials": [
+        {
+          "name": "random/45/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 49,
+          "comparator_left_g": 13.491600000000005,
+          "nominal_left_g": 10.959100000000007,
+          "two_miss_pct": 12.959915799460386,
+          "other_excess_g": -8.0625,
+          "exact_worst_up_to_two_pct": 12.959915799460386
+        },
+        {
+          "name": "random/45/119",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 49,
+          "comparator_left_g": 13.991300000000003,
+          "nominal_left_g": 11.669500000000006,
+          "two_miss_pct": 11.770171463695256,
+          "other_excess_g": -9.008999999999997,
+          "exact_worst_up_to_two_pct": 11.770171463695256
+        },
+        {
+          "name": "random/45/719",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 49,
+          "comparator_left_g": 12.531300000000002,
+          "nominal_left_g": 10.882600000000004,
+          "two_miss_pct": 5.830999178058127,
+          "other_excess_g": -8.264500000000005,
+          "exact_worst_up_to_two_pct": 5.830999178058127
+        },
+        {
+          "name": "random/75/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 29,
+          "comparator_left_g": 13.626600000000003,
+          "nominal_left_g": 10.953100000000006,
+          "two_miss_pct": 14.093757797249474,
+          "other_excess_g": -9.667499999999997,
+          "exact_worst_up_to_two_pct": 14.093757797249474
+        },
+        {
+          "name": "random/75/119",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 29,
+          "comparator_left_g": 13.372600000000006,
+          "nominal_left_g": 10.746600000000008,
+          "two_miss_pct": 14.006251589070162,
+          "other_excess_g": -8.824999999999996,
+          "exact_worst_up_to_two_pct": 14.006251589070162
+        },
+        {
+          "name": "random/75/719",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 29,
+          "comparator_left_g": 12.257300000000008,
+          "nominal_left_g": 11.61760000000001,
+          "two_miss_pct": 1.4660651203772135,
+          "other_excess_g": -8.043,
+          "exact_worst_up_to_two_pct": 1.4660651203772135
+        },
+        {
+          "name": "random/150/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 15,
+          "comparator_left_g": 13.352600000000002,
+          "nominal_left_g": 9.945600000000006,
+          "two_miss_pct": 19.876278777166966,
+          "other_excess_g": -9.326499999999996,
+          "exact_worst_up_to_two_pct": 19.876278777166966
+        },
+        {
+          "name": "random/150/119",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 15,
+          "comparator_left_g": 13.085300000000004,
+          "nominal_left_g": 10.999100000000006,
+          "two_miss_pct": 10.37194408993295,
+          "other_excess_g": -8.665499999999998,
+          "exact_worst_up_to_two_pct": 10.371944089932972
+        },
+        {
+          "name": "random/150/719",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 15,
+          "comparator_left_g": 12.841300000000004,
+          "nominal_left_g": 11.198600000000006,
+          "two_miss_pct": 6.687017669550565,
+          "other_excess_g": -8.491499999999998,
+          "exact_worst_up_to_two_pct": 6.687017669550565
+        },
+        {
+          "name": "random/300/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 8,
+          "comparator_left_g": 13.334300000000006,
+          "nominal_left_g": 10.4266,
+          "two_miss_pct": 16.159078466811195,
+          "other_excess_g": -9.634000000000007,
+          "exact_worst_up_to_two_pct": 16.159078466811195
+        },
+        {
+          "name": "random/300/119",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 8,
+          "comparator_left_g": 12.497300000000003,
+          "nominal_left_g": 10.984100000000005,
+          "two_miss_pct": 7.035119585830518,
+          "other_excess_g": -9.229499999999994,
+          "exact_worst_up_to_two_pct": 7.035119585830518
+        },
+        {
+          "name": "random/300/719",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 8,
+          "comparator_left_g": 12.925300000000007,
+          "nominal_left_g": 10.761600000000008,
+          "two_miss_pct": 11.239197542803625,
+          "other_excess_g": -8.515500000000007,
+          "exact_worst_up_to_two_pct": 11.239197542803625
+        },
+        {
+          "name": "archive-id/45/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 49,
+          "comparator_left_g": 16.859300000000008,
+          "nominal_left_g": 14.758400000000002,
+          "two_miss_pct": 9.952370501740916,
+          "other_excess_g": -4.3333999999999975,
+          "exact_worst_up_to_two_pct": 8.955887848249965
+        },
+        {
+          "name": "archive-id/75/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 29,
+          "comparator_left_g": 16.599300000000007,
+          "nominal_left_g": 14.043800000000012,
+          "two_miss_pct": 11.184206562927324,
+          "other_excess_g": -3.796499999999998,
+          "exact_worst_up_to_two_pct": 11.184206562927324
+        },
+        {
+          "name": "archive-id/150/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 15,
+          "comparator_left_g": 16.468300000000006,
+          "nominal_left_g": 15.042800000000007,
+          "two_miss_pct": 6.044946958702468,
+          "other_excess_g": -4.060500000000001,
+          "exact_worst_up_to_two_pct": 6.044946958702468
+        },
+        {
+          "name": "archive-id/300/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 8,
+          "comparator_left_g": 16.394300000000005,
+          "nominal_left_g": 14.487800000000007,
+          "two_miss_pct": 8.707294608491956,
+          "other_excess_g": -4.517500000000002,
+          "exact_worst_up_to_two_pct": 8.63409843665175
+        },
+        {
+          "name": "piece-area/45/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 49,
+          "comparator_left_g": 21.444100000000006,
+          "nominal_left_g": 20.3258,
+          "two_miss_pct": 1.70349886448955,
+          "other_excess_g": 0.4985000000000035,
+          "exact_worst_up_to_two_pct": 1.70349886448955
+        },
+        {
+          "name": "piece-area/75/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 29,
+          "comparator_left_g": 20.55410000000001,
+          "nominal_left_g": 18.307300000000005,
+          "two_miss_pct": 8.435300013136072,
+          "other_excess_g": -0.464500000000001,
+          "exact_worst_up_to_two_pct": 7.705518606993267
+        },
+        {
+          "name": "piece-area/150/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 15,
+          "comparator_left_g": 20.13010000000001,
+          "nominal_left_g": 18.483800000000006,
+          "two_miss_pct": 5.629877645913339,
+          "other_excess_g": 0.1269999999999989,
+          "exact_worst_up_to_two_pct": 5.4609763488507435
+        },
+        {
+          "name": "piece-area/300/19",
+          "rows": 2201,
+          "picks": 440,
+          "trays": 8,
+          "comparator_left_g": 19.819100000000002,
+          "nominal_left_g": 18.169800000000006,
+          "two_miss_pct": 5.733358225146423,
+          "other_excess_g": 0.003999999999997783,
+          "exact_worst_up_to_two_pct": 4.976512556069634
+        }
+      ],
+      "source_exact_stress_summary_sha256": "43c7375ed73479b229e806f969d80fdd4df4e68219f15c04e9cb3e9c2597f6d4"
+    },
+    "phone": {
+      "source_summary_sha256": "58b42a4875994014119d738d6238f15d0098cb9582c406b40591a5eeb2ed1cab",
+      "whole_lot_two_miss_pct": 15.082572736275768,
+      "trials": [
+        {
+          "name": "random/45/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 69,
+          "comparator_left_g": 23.9238,
+          "nominal_left_g": 20.364800000000002,
+          "two_miss_pct": 6.87599796019025,
+          "other_excess_g": -3.736000000000004,
+          "exact_worst_up_to_two_pct": 6.775679448916971
+        },
+        {
+          "name": "random/45/119",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 69,
+          "comparator_left_g": 33.559799999999996,
+          "nominal_left_g": 25.7928,
+          "two_miss_pct": 1.3259912156806442,
+          "other_excess_g": 0.33899999999999864,
+          "exact_worst_up_to_two_pct": 1.3259912156806442
+        },
+        {
+          "name": "random/45/719",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 69,
+          "comparator_left_g": 31.021800000000013,
+          "nominal_left_g": 22.6678,
+          "two_miss_pct": 0.9477206351662715,
+          "other_excess_g": -0.1711000000000098,
+          "exact_worst_up_to_two_pct": 0.9477206351662715
+        },
+        {
+          "name": "random/75/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 41,
+          "comparator_left_g": 26.125799999999998,
+          "nominal_left_g": 19.751800000000003,
+          "two_miss_pct": 13.266579396611755,
+          "other_excess_g": -4.650000000000006,
+          "exact_worst_up_to_two_pct": 13.266579396611755
+        },
+        {
+          "name": "random/75/119",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 41,
+          "comparator_left_g": 31.22380000000001,
+          "nominal_left_g": 22.377800000000008,
+          "two_miss_pct": 3.8528302128504666,
+          "other_excess_g": -4.250499999999995,
+          "exact_worst_up_to_two_pct": 3.8528302128504666
+        },
+        {
+          "name": "random/75/719",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 41,
+          "comparator_left_g": 30.943799999999996,
+          "nominal_left_g": 20.497799999999998,
+          "two_miss_pct": 8.224587801110383,
+          "other_excess_g": -4.982999999999997,
+          "exact_worst_up_to_two_pct": 8.224587801110395
+        },
+        {
+          "name": "random/150/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 21,
+          "comparator_left_g": 23.150800000000004,
+          "nominal_left_g": 20.09280000000001,
+          "two_miss_pct": 5.83133196261032,
+          "other_excess_g": -6.559000000000005,
+          "exact_worst_up_to_two_pct": 5.831331962610342
+        },
+        {
+          "name": "random/150/119",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 21,
+          "comparator_left_g": 30.490800000000007,
+          "nominal_left_g": 22.343799999999987,
+          "two_miss_pct": 0.31484906922749634,
+          "other_excess_g": -5.545500000000004,
+          "exact_worst_up_to_two_pct": 0.31484906922749634
+        },
+        {
+          "name": "random/150/719",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 21,
+          "comparator_left_g": 30.335800000000006,
+          "nominal_left_g": 19.91579999999999,
+          "two_miss_pct": 8.801482077281664,
+          "other_excess_g": -6.122,
+          "exact_worst_up_to_two_pct": 8.801482077281674
+        },
+        {
+          "name": "random/300/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 11,
+          "comparator_left_g": 23.616800000000012,
+          "nominal_left_g": 18.4628,
+          "two_miss_pct": 12.571559229023432,
+          "other_excess_g": -5.880499999999991,
+          "exact_worst_up_to_two_pct": 12.571559229023455
+        },
+        {
+          "name": "random/300/119",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 11,
+          "comparator_left_g": 31.30879999999999,
+          "nominal_left_g": 19.0698,
+          "two_miss_pct": 13.347684995911656,
+          "other_excess_g": -7.608499999999999,
+          "exact_worst_up_to_two_pct": 13.347684995911656
+        },
+        {
+          "name": "random/300/719",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 11,
+          "comparator_left_g": 28.644800000000004,
+          "nominal_left_g": 18.238799999999998,
+          "two_miss_pct": 9.844718762218651,
+          "other_excess_g": -7.861999999999995,
+          "exact_worst_up_to_two_pct": 9.844718762218651
+        },
+        {
+          "name": "archive-id/45/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 69,
+          "comparator_left_g": 46.87530000000001,
+          "nominal_left_g": 41.7338,
+          "two_miss_pct": 7.015421767967367,
+          "other_excess_g": -2.7319999999999993,
+          "exact_worst_up_to_two_pct": 7.015421767967367
+        },
+        {
+          "name": "archive-id/75/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 41,
+          "comparator_left_g": 46.28530000000001,
+          "nominal_left_g": 36.5428,
+          "two_miss_pct": 5.869034012958762,
+          "other_excess_g": -0.10149999999999793,
+          "exact_worst_up_to_two_pct": 5.869034012958762
+        },
+        {
+          "name": "archive-id/150/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 21,
+          "comparator_left_g": 49.616299999999995,
+          "nominal_left_g": 34.2518,
+          "two_miss_pct": 10.491511862029201,
+          "other_excess_g": -1.4125000000000014,
+          "exact_worst_up_to_two_pct": 10.491511862029201
+        },
+        {
+          "name": "archive-id/300/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 11,
+          "comparator_left_g": 47.992300000000014,
+          "nominal_left_g": 35.8793,
+          "two_miss_pct": 4.198590190509755,
+          "other_excess_g": 1.2765000000000022,
+          "exact_worst_up_to_two_pct": 4.198590190509755
+        },
+        {
+          "name": "piece-area/45/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 69,
+          "comparator_left_g": 49.29660000000001,
+          "nominal_left_g": 48.2196,
+          "two_miss_pct": -1.16235196747847,
+          "other_excess_g": 3.1050000000000004,
+          "exact_worst_up_to_two_pct": -1.16235196747847
+        },
+        {
+          "name": "piece-area/75/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 41,
+          "comparator_left_g": 55.1336,
+          "nominal_left_g": 47.686099999999996,
+          "two_miss_pct": 5.589150717529789,
+          "other_excess_g": 2.242000000000001,
+          "exact_worst_up_to_two_pct": 5.589150717529789
+        },
+        {
+          "name": "piece-area/150/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 21,
+          "comparator_left_g": 52.675099999999986,
+          "nominal_left_g": 46.1152,
+          "two_miss_pct": 4.464917959339399,
+          "other_excess_g": 2.6119999999999983,
+          "exact_worst_up_to_two_pct": 4.464917959339399
+        },
+        {
+          "name": "piece-area/300/19",
+          "rows": 3101,
+          "picks": 620,
+          "trays": 11,
+          "comparator_left_g": 52.6271,
+          "nominal_left_g": 47.1357,
+          "two_miss_pct": 1.5360907213203823,
+          "other_excess_g": 1.9235000000000042,
+          "exact_worst_up_to_two_pct": 1.5360907213203823
+        }
+      ],
+      "source_exact_stress_summary_sha256": "0737f81dc876957bb851e2d4cca8c8233bcf25934dcde143ff5da7d195a34635"
+    }
+  }
+}

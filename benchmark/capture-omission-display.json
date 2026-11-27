@@ -1,0 +1,52 @@
+{
+  "scope": "Known-lot replay only; omission before ranking, pre-omission grams denominator and fixed budgets.",
+  "source_summary_sha256": "5bb07bfdf5d04ff3f58a805dd82de40124ff7e1d431d003966546a822bcd70d1",
+  "lots": {
+    "appliance": {
+      "omitted": 22,
+      "clean": {
+        "k": 440,
+        "base_left_g": 13.107300000000002,
+        "challenger_left_g": 10.2286,
+        "pct": 21.962570475994305,
+        "after_one_miss_pct": 19.16260404507414,
+        "after_two_misses_pct": 16.622035049171092,
+        "base_other_g": 37.4547,
+        "challenger_other_g": 28.231700000000004
+      },
+      "stress": {
+        "k": 440,
+        "base_left_g": 17.983300000000003,
+        "challenger_left_g": 15.205600000000004,
+        "pct": 15.445997119549803,
+        "after_one_miss_pct": 13.11049696106943,
+        "after_two_misses_pct": 11.258778978274286,
+        "base_other_g": 38.6717,
+        "challenger_other_g": 28.811700000000002
+      }
+    },
+    "phone": {
+      "omitted": 31,
+      "clean": {
+        "k": 620,
+        "base_left_g": 29.88879999999999,
+        "challenger_left_g": 17.5488,
+        "pct": 41.28636813789779,
+        "after_one_miss_pct": 18.956933700918043,
+        "after_two_misses_pct": 15.082572736275768,
+        "base_other_g": 65.042,
+        "challenger_other_g": 56.694
+      },
+      "stress": {
+        "k": 620,
+        "base_left_g": 42.450800000000015,
+        "challenger_left_g": 38.952799999999996,
+        "pct": 8.240127394536778,
+        "after_one_miss_pct": 6.15771669791857,
+        "after_two_misses_pct": 4.975171257078815,
+        "base_other_g": 63.94799999999999,
+        "challenger_other_g": 56.598
+      }
+    }
+  }
+}
